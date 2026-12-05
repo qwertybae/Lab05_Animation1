@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/margin_basex2">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="5">
+
+        <ImageView
+            android:id="@+id/iv_uit_logo"
+            android:layout_width="@dimen/image_base"
+            android:layout_height="@dimen/image_base"
+            android:layout_gravity="center"
+            android:scaleType="fitCenter"
+            android:src="@drawable/uit_logo" />
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_base"
+        android:gravity="center"
+        android:text="@string/from_xml"
+        android:textSize="@dimen/text_medium"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="6">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button android:id="@+id/btn_fade_in_xml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fade_in" />
+            <Button android:id="@+id/btn_fade_out_xml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fade_out" />
+            <Button android:id="@+id/btn_blink_xml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/blink" />
+            <Button android:id="@+id/btn_zoom_in_xml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/zoom_in" />
+            <Button android:id="@+id/btn_zoom_out_xml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/zoom_out" />
+            <Button android:id="@+id/btn_rotate_xml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/rotate" />
+            <Button android:id="@+id/btn_move_xml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/move" />
+            <Button android:id="@+id/btn_slide_up_xml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/slide_up" />
+            <Button android:id="@+id/btn_bounce_xml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/bounce" />
+            <Button android:id="@+id/btn_combine_xml" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/combine" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
